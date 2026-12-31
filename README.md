@@ -18,5 +18,6 @@
 - docs/06-test-report.md — گزارش آزمون
 
 ## GitHub
-https://github.com/saeedehmm/student-project
-- Trello: https://trello.com/b/P1N0ecDN/student-request-system
+[student-project](https://github.com/saeedehmm/student-project)
+
+- [Trello Board](https://trello.com/b/P1N0ecDN/student-request-system)
